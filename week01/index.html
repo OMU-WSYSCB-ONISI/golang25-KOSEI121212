@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Webシステム構築基礎 </title>
+
+    <style>
+    #clock {
+      font-size: 2em;
+      font-weight: bold;
+      color: #007bff;
+      text-align: center;
+      margin-top: 20px;
+      }
+    </style>
+</head>
+<body>
+
+  <div id="clock"></div>
+
+  <script>
+    // 時計を更新する関数
+    function updateClock() {
+      const now = new Date();
+      const hours = String(now.getHours()).padStart(2, '0');
+      const minutes = String(now.getMinutes()).padStart(2, '0');
+      const seconds = String(now.getSeconds()).padStart(2, '0');
+      document.getElementById("clock").textContent = `${hours}:${minutes}:${seconds}`;
+    }
+
+
+    updateClock();
+    setInterval(updateClock, 1000);
+  </script>
+
+
+    <h1>Webシステム構築基礎 </h1>
+    <p>山本晃聖（AAA23298）</p>
+
+    <div>
+        <h2>おすすめの食べ物：ラーメン</h2>
+        <img src="https://cdn.pixabay.com/photo/2018/03/15/10/33/bars-ramen-in-saigon-3227779_1280.jpg"
+             width="400" height="300" alt="ラーメンの写真">
+        <p>
+            日本の定番食ともいえるラーメン。スープや麺の種類が多く、地域ごとに個性があります。<br>
+            私のおすすめは久留米の「とんこつラーメン」で、濃厚でコクのある味わいが魅力です。
+        </p>
+        <ul>
+            <li>スープがまろやかで深い味わい！</li>
+            <li>替え玉でボリューム満点！</li>
+            <li>ニンニクや胡椒などで味変が出来る！</li>
+        </ul>
+    </div>
+
+    <div>
+        <h2>🔗 関連リンク</h2>
+        <p>
+            <a href="second.html">おすすめの旅行先ページへ</a>
+        </p>
+    </div>
+</body>
+</html>
